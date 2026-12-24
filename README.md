@@ -38,8 +38,3 @@ docker run --rm --name shipments-service \
 Please be aware of the port being used in the docker command (9050) and the one configured in the
 [application.yml](src/main/resources/application.yml) file within the source code. They must be the same.
 
-
-## Database
-The project is using the pattern **one-database-per-service**.\
-It uses a file based **H2** database for simplicity matters, since this is only a portfolio project.\
-Tables are created and updated on application start up.
